@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
 import photo0 from '../assets/photos/gallery/christmas-wreath-board.jpg'
-import photo1 from '../assets/photos/gallery/christmas-gift-basket.jpg'
-import photo2 from '../assets/photos/gallery/christmas-prosciutto-fig-tartlets.jpg'
-import photo3 from '../assets/photos/gallery/christmas-salmon-croissants.jpg'
-import photo4 from '../assets/photos/gallery/christmas-fruit-platter.jpg'
+import photo1 from '../assets/photos/gallery/christmas-buffet-hydrangea.jpg'
+import photo2 from '../assets/photos/gallery/christmas-buffet-shrimp-caviar.jpg'
+import photo3 from '../assets/photos/gallery/christmas-buffet-fruit-towers.jpg'
+import photo4 from '../assets/photos/gallery/christmas-shrimp-cups.jpg'
 
 const CHECKLIST = [
   'Prepared by our own team in a licensed commercial kitchen',
@@ -18,10 +18,10 @@ const CHECKLIST = [
 
 const PHOTOS = [
   { src: photo0, alt: 'MIASO holiday charcuterie wreath with a red velvet ribbon, surrounded by Christmas decorations' },
-  { src: photo1, alt: 'Holiday charcuterie gift box wrapped with a red ribbon and a MIASO thank-you card' },
-  { src: photo2, alt: 'Prosciutto and fig tartlets served at a corporate holiday event' },
-  { src: photo3, alt: 'Smoked salmon and cucumber croissant sandwiches served at a corporate holiday event' },
-  { src: photo4, alt: 'Fresh fruit platter with kiwi, grapes, strawberries and dragon fruit' },
+  { src: photo1, alt: 'Styled MIASO buffet on black-draped tiers with a white hydrangea arrangement and assorted canapés' },
+  { src: photo2, alt: 'Buffet table with tempura shrimp cups, caviar blinis, canapé trays and sandwiches at a corporate event' },
+  { src: photo3, alt: 'Grazing display of fresh fruit with prosciutto and fig tartlets on a tiered event buffet' },
+  { src: photo4, alt: 'Tempura shrimp served upright in clear tasting cups' },
 ]
 
 function prefersReducedMotion() {
