@@ -26,8 +26,8 @@
   grid-area: collage;
   align-self: stretch;
   display: grid;
-  grid-template-columns: 1.45fr 1fr;
-  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1.35fr 1fr;
   gap: 10px;
   /* The collage takes its height from the text column next to it (it
      stretches across both rows) instead of pushing the hero taller:
@@ -44,10 +44,10 @@
   border-radius: var(--radius);
 }
 
-/* one large photo on the left, two small ones stacked on the right */
+/* one wide establishing shot on top, two closer shots below */
 .hero-xmas__collage .hero-xmas__big {
-  grid-column: 1;
-  grid-row: 1 / -1;
+  grid-column: 1 / -1;
+  grid-row: 1;
 }
 
 .hero-xmas__price {

@@ -1,6 +1,6 @@
 import './HeroXmas.css'
-import wreathPhoto from '../assets/photos/xmas-hero-wreath.webp'
-import giftPhoto from '../assets/photos/xmas-hero-gift.webp'
+import tablePhoto from '../assets/photos/xmas-hero-table.webp'
+import bruschettaPhoto from '../assets/photos/xmas-hero-bruschetta.webp'
 import skewersPhoto from '../assets/photos/xmas-hero-skewers.webp'
 import useReveal from '../hooks/useReveal.js'
 
@@ -43,12 +43,12 @@ export default function HeroXmas({ onRequestQuote }) {
         <div className={cls(media, 'hero-xmas__collage')} ref={media.ref}>
           <img
             className="hero-xmas__big"
-            src={wreathPhoto}
-            alt="Christmas charcuterie wreath with a red ribbon, cheese, cured meats and fruit"
+            src={tablePhoto}
+            alt="A MIASO holiday buffet table with candles, evergreens and red ribbons, set with canapés, cups and cocktails"
           />
           <img
-            src={giftPhoto}
-            alt="Spinach pancake canapés with herb cream and an edible pansy on a silver tray"
+            src={bruschettaPhoto}
+            alt="Tomato bruschetta on a silver platter beside holiday cocktails and macarons"
             loading="eager"
           />
           <img
