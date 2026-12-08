@@ -11,40 +11,40 @@ import cartWidePhoto from '../assets/photos/catering-cart-wide.webp'
 
 const OPTIONS = [
   {
-    title: 'Office Gatherings & Holiday Parties',
+    title: 'Office Lunches & Drop-Off Catering',
     priceLine: 'Coffee breaks from $13.50/guest',
     minimum: null,
     description:
-      'Boxed lunches, power bowls, grazing boats and sharing platters for office gatherings, meetings, staff appreciation and holiday parties.',
-    bestFor: 'office gatherings, holiday parties, meetings',
+      'Individual lunch boxes, power bowls, grazing boats, cups and sharing platters for meetings, training days, staff appreciation and office celebrations.',
+    bestFor: 'meetings, training days, office celebrations',
     photo: gatheringPhoto,
     photoPosition: '50% 50%',
-    alt: 'Hummus boats garnished with baby carrots, broccolini and pea shoots on a silver platter',
+    alt: 'A MIASO holiday buffet with candles, evergreen branches and red berries, with canapes and salads',
   },
   {
-    title: 'Grazing Platters & Drop-Off Catering',
+    title: 'Shareable Platters',
     priceLine: null,
     minimum: 'No minimum',
     description:
-      'Beautifully styled platters and boxes with cheeses, charcuterie, seasonal fruit, artisanal breads and optional hot bites, delivered ready to serve — ideal for networking events, client receptions and open houses.',
-    bestFor: 'networking events, client receptions',
+      'Beautifully styled spreads featuring cheeses, charcuterie, seasonal fruit, artisanal breads and optional hot bites — ideal for networking events, client receptions and open houses.',
+    bestFor: 'networking events, client receptions',
     photo: grazingPhoto,
     photoPosition: '50% 50%',
     alt: 'A holiday charcuterie wreath with a red ribbon being placed on a festive table',
   },
   {
-    title: 'Individually Packed Treats & Team Gifting',
+    title: 'Individual Cups & Boats',
     priceLine: 'From $14.50 each, down to $12 at 200+',
-    minimum: '10 cups',
+    minimum: '10 cups',
     description:
-      'Individually portioned charcuterie cups, grazing boats, lunch boxes and power bowls — easy to serve at meetings and conferences, or to send as a thoughtful team or client gift. Minimal setup and cleanup.',
-    bestFor: 'team gifting, meetings, conferences',
+      'Individually portioned charcuterie cups and grazing boats, prepared for easy serving at meetings, conferences, networking events and team celebrations. A polished, convenient option with minimal setup and cleanup.',
+    bestFor: 'meetings, networking events, team celebrations',
     photo: giftingPhoto,
     photoPosition: '50% 50%',
     alt: 'A MIASO gift box wrapped in cellophane with a red velvet ribbon and a thank-you card',
   },
   {
-    title: 'Mobile Cart Live Service',
+    title: 'Mobile Cart',
     priceLine: 'From $22/guest + setup · 2-hour staffed service',
     minimum: null,
     description:
