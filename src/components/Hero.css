@@ -162,3 +162,18 @@
 .hero__intro .pill {
   text-wrap: balance;
 }
+
+/* Christmas variant on phones: the stack above the video was too dense —
+   keep eyebrow, headline, CTA; drop the long description and trust line. */
+@media (max-width: 560px) {
+  .hero--xmas .hero__desc,
+  .hero--xmas .hero__trust {
+    display: none;
+  }
+  .hero--xmas .hero__intro {
+    gap: 16px;
+  }
+  .hero--xmas .hero__actions {
+    margin-top: 6px;
+  }
+}

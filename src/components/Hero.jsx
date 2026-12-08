@@ -37,7 +37,7 @@ export default function Hero({ onRequestQuote }) {
   const rest = useReveal({ immediate: true, delay: 460 })
 
   return (
-    <section className="hero" id="top">
+    <section className={`hero${isXmas ? ' hero--xmas' : ''}`} id="top">
       <div className="hero__grid">
         <div className="hero__intro">
           <span
