@@ -47,7 +47,7 @@ const FAQS = [
 
 const XMAS_FAQ = {
   q: 'Can the macarons carry our company logo?',
-  a: 'Yes. With the holiday offer, macarons with your company logo come as a gift. Send your logo with your request and we will confirm the details in your quote.',
+  a: 'Yes. Book your holiday party by December 20 and get complimentary macarons with your company logo for your team. Send your logo with your request and we will confirm the details in your quote.',
 }
 
 export default function FAQ() {

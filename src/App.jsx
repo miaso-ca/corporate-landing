@@ -12,6 +12,8 @@ import FinalForm from './components/FinalForm.jsx'
 import Footer from './components/Footer.jsx'
 import QuoteModal from './components/QuoteModal.jsx'
 import StickyCta from './components/StickyCta.jsx'
+import XmasOffer from './components/XmasOffer.jsx'
+import { isXmas } from './lib/campaign.js'
 
 export default function App() {
   const [quoteOpen, setQuoteOpen] = useState(false)
@@ -44,6 +46,7 @@ export default function App() {
       </div>
       <Hero onRequestQuote={() => setQuoteOpen(true)} />
       <StatsBar />
+      {isXmas && <XmasOffer />}
       <CateringOptions />
       <WhyMiaso />
       <HowItWorks onRequestQuote={() => setQuoteOpen(true)} />

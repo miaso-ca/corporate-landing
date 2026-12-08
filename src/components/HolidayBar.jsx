@@ -47,11 +47,11 @@ export default function HolidayBar() {
       <p className="holiday-bar__text">
         <span className="holiday-bar__desktop">
           {isXmas
-            ? 'HOLIDAY OFFER\u00a0\u00a0|\u00a0\u00a0$55 per guest + macarons with your company logo as a gift'
+            ? 'HOLIDAY CORPORATE PACKAGE\u00a0\u00a0|\u00a0\u00a0$55 / guest\u00a0+ complimentary logo macarons when you book by Dec\u00a020'
             : 'HOLIDAY 2026\u00a0\u00a0|\u00a0\u00a0Now booking November & December holiday parties'}
         </span>
         <span className="holiday-bar__mobile">
-          {isXmas ? 'Holiday offer: $55 per guest\u00a0+ logo macarons as a gift' : 'Now booking holiday parties'}
+          {isXmas ? 'Holiday package: $55 / guest\u00a0+ free logo macarons, book by Dec\u00a020' : 'Now booking holiday parties'}
         </span>
       </p>
       <a className="holiday-bar__cta" href="#quote" onClick={handleCheckDates}>
