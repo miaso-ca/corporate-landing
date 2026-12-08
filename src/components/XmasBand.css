@@ -105,11 +105,18 @@
   text-wrap: balance;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 860px) {
   .xmas-band__inner {
     grid-template-columns: 1fr;
     padding: 40px 24px;
   }
+  .xmas-band__gift img {
+    flex-basis: 40%;
+    width: 40%;
+  }
+}
+
+@media (max-width: 560px) {
   .xmas-band__gift {
     flex-direction: column;
     align-items: flex-start;
@@ -117,5 +124,9 @@
   .xmas-band__gift img {
     flex: none;
     width: 100%;
+  }
+  .xmas-band__cta {
+    justify-self: stretch;
+    text-align: center;
   }
 }

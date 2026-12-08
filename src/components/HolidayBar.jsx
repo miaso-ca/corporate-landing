@@ -43,15 +43,15 @@ export default function HolidayBar() {
   }
 
   return (
-    <div className="holiday-bar">
+    <div className={`holiday-bar${isXmas ? ' holiday-bar--xmas' : ''}`}>
       <p className="holiday-bar__text">
         <span className="holiday-bar__desktop">
           {isXmas
-            ? 'HOLIDAY CORPORATE PACKAGE\u00a0\u00a0|\u00a0\u00a0$55 / guest\u00a0+ complimentary logo macarons when you book by Dec\u00a020'
+            ? 'HOLIDAY CORPORATE PACKAGE\u00a0\u00a0|\u00a0\u00a0$55\u00a0/\u00a0guest\u00a0+ complimentary logo macarons when you book by Dec\u00a020'
             : 'HOLIDAY 2026\u00a0\u00a0|\u00a0\u00a0Now booking November & December holiday parties'}
         </span>
         <span className="holiday-bar__mobile">
-          {isXmas ? 'Holiday package: $55 / guest\u00a0+ free logo macarons, book by Dec\u00a020' : 'Now booking holiday parties'}
+          {isXmas ? 'Holiday package: $55\u00a0/\u00a0guest\u00a0+ free logo macarons, book by Dec\u00a020' : 'Now booking holiday parties'}
         </span>
       </p>
       <a className="holiday-bar__cta" href="#quote" onClick={handleCheckDates}>

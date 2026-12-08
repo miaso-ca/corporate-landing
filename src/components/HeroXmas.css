@@ -76,15 +76,30 @@
 }
 
 @media (max-width: 560px) {
+  .hero-xmas__top {
+    gap: 12px;
+  }
   .hero-xmas__top .pill {
     font-size: 10px;
     letter-spacing: 0.08em;
   }
+  .hero-xmas__top .hero__title {
+    font-size: 26px;
+    line-height: 1.16;
+  }
   .hero-xmas__price {
-    font-size: 21px;
+    font-size: 19px;
+    margin-top: 10px;
+  }
+  .hero-xmas__collage {
+    gap: 8px;
+  }
+  .hero-xmas__collage .hero-xmas__big {
+    aspect-ratio: 16 / 11;
   }
   .hero-xmas__top .hero__desc {
     max-width: none;
+    margin-top: 10px;
     font-size: 14px;
     line-height: 1.5;
   }

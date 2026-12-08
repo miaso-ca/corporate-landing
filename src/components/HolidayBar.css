@@ -83,3 +83,14 @@
     right: 4px;
   }
 }
+
+/* Christmas variant: its desktop copy is long, so the short version takes
+   over already below 900px (otherwise it wraps to two lines on tablets). */
+@media (max-width: 900px) {
+  .holiday-bar--xmas .holiday-bar__desktop {
+    display: none;
+  }
+  .holiday-bar--xmas .holiday-bar__mobile {
+    display: inline;
+  }
+}
