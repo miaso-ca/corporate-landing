@@ -1,10 +1,9 @@
 import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
 import photo0 from '../assets/photos/gallery/christmas-wreath-board.jpg'
-import photo1 from '../assets/photos/gallery/christmas-buffet-hydrangea.jpg'
-import photo2 from '../assets/photos/gallery/christmas-buffet-shrimp-caviar.jpg'
-import photo3 from '../assets/photos/gallery/christmas-buffet-fruit-towers.jpg'
-import photo4 from '../assets/photos/gallery/christmas-shrimp-cups.jpg'
+import photo1 from '../assets/photos/gallery/christmas-gift-croissants.jpg'
+import photo2 from '../assets/photos/gallery/christmas-team-tartlets.jpg'
+import photo3 from '../assets/photos/gallery/christmas-shrimp-cups.jpg'
 
 const CHECKLIST = [
   'Prepared by our own team in a licensed commercial kitchen',
@@ -18,10 +17,9 @@ const CHECKLIST = [
 
 const PHOTOS = [
   { src: photo0, alt: 'MIASO holiday charcuterie wreath with a red velvet ribbon, surrounded by Christmas decorations' },
-  { src: photo1, alt: 'Styled MIASO buffet on black-draped tiers with a white hydrangea arrangement and assorted canapés' },
-  { src: photo2, alt: 'Buffet table with tempura shrimp cups, caviar blinis, canapé trays and sandwiches at a corporate event' },
-  { src: photo3, alt: 'Grazing display of fresh fruit with prosciutto and fig tartlets on a tiered event buffet' },
-  { src: photo4, alt: 'Tempura shrimp served upright in clear tasting cups' },
+  { src: photo1, alt: 'A holiday gift box with a red ribbon and a MIASO thank-you card, next to a tray of salmon croissant sandwiches' },
+  { src: photo2, alt: 'A MIASO team member holding a tray of beetroot carpaccio, next to prosciutto and fig tartlets' },
+  { src: photo3, alt: 'Tempura shrimp in clear tasting cups, next to creamy appetizer cups with pesto and tomato' },
 ]
 
 function prefersReducedMotion() {
