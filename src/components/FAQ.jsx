@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './FAQ.css'
+import { isXmas } from '../lib/campaign.js'
 
 const FAQS = [
   {
@@ -44,6 +45,11 @@ const FAQS = [
   },
 ]
 
+const XMAS_FAQ = {
+  q: 'Can the macarons carry our company logo?',
+  a: 'Yes. With the holiday offer, macarons with your company logo come as a gift. Send your logo with your request and we will confirm the details in your quote.',
+}
+
 export default function FAQ() {
   const [openIndex, setOpenIndex] = useState(null)
   // No reveal wrapper here on purpose - see CateringOptions.jsx for the
@@ -57,7 +63,7 @@ export default function FAQ() {
       <div className="faq__panel">
         <h2>Frequently Asked Questions</h2>
         <div className="faq__list">
-          {FAQS.map((item, i) => {
+          {(isXmas ? [XMAS_FAQ, ...FAQS] : FAQS).map((item, i) => {
             const isOpen = openIndex === i
             return (
               <div className="faq__item" key={item.q}>

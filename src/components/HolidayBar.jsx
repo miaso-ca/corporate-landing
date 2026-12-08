@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { setPreselect } from '../lib/preselect.js'
 import { setCampaign } from '../lib/utm.js'
+import { isXmas } from '../lib/campaign.js'
 import './HolidayBar.css'
 
 // Hides for good after this date (year boundary — 2026 → 2027) and also
@@ -38,20 +39,24 @@ export default function HolidayBar() {
 
   function handleCheckDates() {
     setPreselect({ eventType: 'Holiday Party' })
-    setCampaign('holiday-2026')
+    setCampaign(isXmas ? 'xmas-offer' : 'holiday-2026')
   }
 
   return (
     <div className="holiday-bar">
       <p className="holiday-bar__text">
         <span className="holiday-bar__desktop">
-          HOLIDAY 2026&nbsp;&nbsp;|&nbsp;&nbsp;Now booking November &amp; December holiday parties
+          {isXmas
+            ? 'HOLIDAY OFFER\u00a0\u00a0|\u00a0\u00a0$55 per guest + macarons with your company logo as a gift'
+            : 'HOLIDAY 2026\u00a0\u00a0|\u00a0\u00a0Now booking November & December holiday parties'}
         </span>
-        <span className="holiday-bar__mobile">Now booking holiday parties</span>
+        <span className="holiday-bar__mobile">
+          {isXmas ? '$55 per guest + logo macarons as a gift' : 'Now booking holiday parties'}
+        </span>
       </p>
       <a className="holiday-bar__cta" href="#quote" onClick={handleCheckDates}>
-        <span className="holiday-bar__desktop">Check availability</span>
-        <span className="holiday-bar__mobile">Check dates</span>
+        <span className="holiday-bar__desktop">{isXmas ? 'Get the offer' : 'Check availability'}</span>
+        <span className="holiday-bar__mobile">{isXmas ? 'Get offer' : 'Check dates'}</span>
       </a>
       <button
         className="holiday-bar__close"

@@ -3,6 +3,7 @@ import './Hero.css'
 import videoPoster from '../assets/photos/hero-video-poster.jpg'
 import valentinaIntro from '../assets/videos/valentina-intro.mp4'
 import useReveal from '../hooks/useReveal.js'
+import { isXmas } from '../lib/campaign.js'
 
 function HeroVideo() {
   const [playing, setPlaying] = useState(false)
@@ -45,7 +46,7 @@ export default function Hero({ onRequestQuote }) {
             }`}
             ref={eyebrow.ref}
           >
-            Catering in Toronto &amp;&nbsp;GTA
+            {isXmas ? 'Corporate Christmas catering in Toronto\u00a0& GTA' : 'Catering in Toronto &\u00a0GTA'}
           </span>
           <h1
             className={`hero__title reveal ${headline.visible ? 'reveal--visible' : ''}`}
@@ -60,9 +61,14 @@ export default function Hero({ onRequestQuote }) {
               Mobile Cart and full-service events, MIASO delivers fresh food, thoughtful
               presentation and seamless support across Toronto and the GTA.
             </p>
+            {isXmas && (
+              <p className="hero__offer">
+                Holiday offer: $55 per guest + macarons with your company logo as a&nbsp;gift.
+              </p>
+            )}
             <div className="hero__actions">
               <button className="btn" type="button" onClick={onRequestQuote}>
-                Request a Corporate&nbsp;Quote
+                {isXmas ? 'Book your holiday\u00a0party' : 'Request a Corporate\u00a0Quote'}
               </button>
             </div>
             <div className="hero__trust">
