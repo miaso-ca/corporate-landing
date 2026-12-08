@@ -35,7 +35,7 @@ export default function HeroXmas({ onRequestQuote }) {
             </p>
             <p className="hero__desc">
               Book by December 20 — celebrate anytime, even in January. From 20&nbsp;guests,
-              with delivery and setup across Toronto &amp; the&nbsp;GTA.
+              with delivery and setup across Toronto&nbsp;&amp; the&nbsp;GTA.
             </p>
           </div>
         </div>
@@ -44,7 +44,7 @@ export default function HeroXmas({ onRequestQuote }) {
           <img
             className="hero-xmas__big"
             src={tablePhoto}
-            alt="MIASO holiday buffet table with candles, greenery and red ribbons"
+            alt="MIASO holiday table: bruschetta on a silver tray, cocktails and festive decor"
           />
           <img
             src={macaronsPhoto}
