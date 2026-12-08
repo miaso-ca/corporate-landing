@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
-import photo1 from '../assets/photos/gallery/event-hummus-boats.jpg'
+import photo1 from '../assets/photos/gallery/event-candles-greenery-spread.jpg'
 import photo2 from '../assets/photos/gallery/event-bruschetta-cocktails.jpg'
 import photo3 from '../assets/photos/gallery/event-styling-details.jpg'
 import photo4 from '../assets/photos/gallery/event-service-table.jpg'
@@ -17,7 +17,7 @@ const CHECKLIST = [
 ]
 
 const PHOTOS = [
-  { src: photo1, alt: 'Hummus boats garnished with baby carrots, broccolini and pea shoots on a silver platter' },
+  { src: photo1, alt: 'A MIASO holiday buffet with candles, evergreen branches, red berries and a spread of canapés, salads and desserts' },
   { src: photo2, alt: 'Tomato bruschetta on a silver tray with festive cocktails garnished with edible flowers' },
   { src: photo3, alt: 'Holiday table styling by MIASO: winterberry branches in a silver vase, candles with red velvet ribbons and a MIASO QR card' },
   { src: photo4, alt: 'A MIASO team member serving guests at a holiday buffet decorated with candles and red ribbons' },
