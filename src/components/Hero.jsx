@@ -46,7 +46,7 @@ export default function Hero({ onRequestQuote }) {
             }`}
             ref={eyebrow.ref}
           >
-            {isXmas ? 'Corporate Christmas catering in Toronto\u00a0&\u00a0GTA' : 'Catering in Toronto &\u00a0GTA'}
+            {isXmas ? 'Christmas catering in Toronto\u00a0&\u00a0GTA' : 'Catering in Toronto &\u00a0GTA'}
           </span>
           <h1
             className={`hero__title reveal ${headline.visible ? 'reveal--visible' : ''}`}
