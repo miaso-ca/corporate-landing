@@ -19,7 +19,7 @@ const OPTIONS = [
     bestFor: 'meetings, training days, office celebrations',
     photo: gatheringPhoto,
     photoPosition: '50% 50%',
-    alt: 'Mini croissant sandwiches with smoked salmon, cream cheese and cucumber, prepared by MIASO',
+    alt: 'Tomato bruschetta on a silver tray beside festive cocktails garnished with rosemary and edible flowers on a styled holiday table',
   },
   {
     title: 'Shareable Platters',
