@@ -1,7 +1,7 @@
 import './HeroXmas.css'
 import buffetPhoto from '../assets/photos/xmas-hero-buffet.webp'
-import tempuraPhoto from '../assets/photos/xmas-hero-tempura.webp'
-import fruitPhoto from '../assets/photos/xmas-hero-fruit.webp'
+import caesarPhoto from '../assets/photos/xmas-hero-caesar.webp'
+import bliniPhoto from '../assets/photos/xmas-hero-blini.webp'
 import useReveal from '../hooks/useReveal.js'
 
 // Christmas first screen, rendered instead of <Hero /> only in the
@@ -44,16 +44,16 @@ export default function HeroXmas({ onRequestQuote }) {
           <img
             className="hero-xmas__big"
             src={buffetPhoto}
-            alt="A tiered black-draped MIASO buffet with canapés, tempura shrimp cups and fresh flowers"
+            alt="Tomato bruschetta on a silver platter beside holiday cocktails with edible flowers and rosemary"
           />
           <img
-            src={tempuraPhoto}
-            alt="Tempura shrimp served upright in clear tasting cups with sweet chili sauce"
+            src={caesarPhoto}
+            alt="Caesar salad in clear tasting cups with croutons and parmesan"
             loading="eager"
           />
           <img
-            src={fruitPhoto}
-            alt="Fresh fruit platter with strawberries, kiwi, dragon fruit, pomegranate and grapes"
+            src={bliniPhoto}
+            alt="Mini blini with herb cream on a silver tray beside orzo salad cups and evergreens"
             loading="eager"
           />
         </div>
