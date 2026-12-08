@@ -3,6 +3,7 @@ import QuickCaptureForm from './QuickCaptureForm.jsx'
 import useReveal from '../hooks/useReveal.js'
 import { setPreselect } from '../lib/preselect.js'
 import { trackCardClick } from '../lib/analytics.js'
+import { isXmas } from '../lib/campaign.js'
 import lunchesPhoto from '../assets/photos/catering-lunches-venue.jpg'
 import platterSpreadPhoto from '../assets/photos/catering-platter-tray.webp'
 import fullserviceTableWidePhoto from '../assets/photos/catering-fullservice-christmas.webp'
@@ -71,7 +72,7 @@ const OPTIONS = [
   },
   {
     title: 'Full-Service Catering',
-    priceLine: 'From $60/guest',
+    priceLine: isXmas ? 'From $55/guest' : 'From $60/guest',
     minimum: '20 guests',
     description:
       'Customized menus, delivery, setup, professional service and cleanup for conferences, galas, product launches, award nights and larger business events.',
