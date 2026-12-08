@@ -1,7 +1,7 @@
 import './HeroXmas.css'
-import guestsPhoto from '../assets/photos/xmas-hero-guests.webp'
-import croissantsPhoto from '../assets/photos/xmas-hero-croissants.webp'
-import skewersPhoto from '../assets/photos/xmas-hero-skewers.webp'
+import buffetPhoto from '../assets/photos/xmas-hero-buffet.webp'
+import tempuraPhoto from '../assets/photos/xmas-hero-tempura.webp'
+import fruitPhoto from '../assets/photos/xmas-hero-fruit.webp'
 import useReveal from '../hooks/useReveal.js'
 
 // Christmas first screen, rendered instead of <Hero /> only in the
@@ -43,17 +43,17 @@ export default function HeroXmas({ onRequestQuote }) {
         <div className={cls(media, 'hero-xmas__collage')} ref={media.ref}>
           <img
             className="hero-xmas__big"
-            src={guestsPhoto}
-            alt="Guests helping themselves at a MIASO holiday buffet with candles, evergreens and red berries"
+            src={buffetPhoto}
+            alt="A tiered black-draped MIASO buffet with canapés, tempura shrimp cups and fresh flowers"
           />
           <img
-            src={croissantsPhoto}
-            alt="Mini croissant sandwiches with smoked salmon, cream cheese and cucumber"
+            src={tempuraPhoto}
+            alt="Tempura shrimp served upright in clear tasting cups with sweet chili sauce"
             loading="eager"
           />
           <img
-            src={skewersPhoto}
-            alt="Grilled chicken skewers served on a mirror at a holiday event"
+            src={fruitPhoto}
+            alt="Fresh fruit platter with strawberries, kiwi, dragon fruit, pomegranate and grapes"
             loading="eager"
           />
         </div>
