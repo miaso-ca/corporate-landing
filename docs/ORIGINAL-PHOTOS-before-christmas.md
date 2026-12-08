@@ -13,3 +13,13 @@
 | Картка Full-Service Catering | CateringOptions.jsx | src/assets/photos/catering-fullservice-tablewide.webp |
 | «You Manage the Event…» (карусель із 5 фото) | WhyMiaso.jsx | src/assets/photos/gallery/mixed-canapes-trio-spread.jpg, tuna-tartare-cucumber-cups.jpg, salmon-skewers-lime.jpg, prosciutto-blackberry-brie-skewers.jpg, cheese-skewers-mirror.jpg |
 | «Trusted for Events…» відео | SocialProof.jsx | src/assets/videos/client-event-clip.mp4 |
+
+## Що змінено у різдвяному оновленні (2026-12-07)
+
+| Слот | Було | Стало |
+|---|---|---|
+| Карусель «You Manage the Event» | 5 фото (див. вище) | + перший слайд `gallery/christmas-wreath-board.jpg` (IMG_6847) |
+| Картка Full-Service | `catering-fullservice-tablewide.webp` | `catering-fullservice-christmas.webp` (IMG_6870) |
+| Відео «Trusted for Events…» | `client-event-clip.mp4` | `christmas-event-clip.mp4` (14.7 с, 6 кадрів, fade-переходи) |
+
+Старі файли залишені в `src/assets`. Відкат: `git revert <commit>` або `git checkout backup-before-christmas-photos`.

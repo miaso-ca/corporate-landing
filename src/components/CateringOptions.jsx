@@ -5,7 +5,7 @@ import { setPreselect } from '../lib/preselect.js'
 import { trackCardClick } from '../lib/analytics.js'
 import lunchesPhoto from '../assets/photos/catering-lunches-venue.jpg'
 import platterSpreadPhoto from '../assets/photos/catering-platter-tray.webp'
-import fullserviceTableWidePhoto from '../assets/photos/catering-fullservice-tablewide.webp'
+import fullserviceTableWidePhoto from '../assets/photos/catering-fullservice-christmas.webp'
 import cupsLineupPhoto from '../assets/photos/catering-cups-lineup.webp'
 import cartWidePhoto from '../assets/photos/catering-cart-wide.webp'
 
@@ -87,7 +87,7 @@ const OPTIONS = [
     // it replaces.
     photo: fullserviceTableWidePhoto,
     photoPosition: '50% 50%',
-    alt: 'MIASO staff member plating canapes at a full outdoor catering table with dishes spanning the table and a bar station in the background',
+    alt: 'MIASO holiday charcuterie wreath with a red velvet ribbon being placed on a festive Christmas table setting',
   },
 ]
 

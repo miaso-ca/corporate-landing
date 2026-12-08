@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import './SocialProof.css'
 import useReveal from '../hooks/useReveal.js'
-import clientVideo from '../assets/videos/client-event-clip.mp4'
+import clientVideo from '../assets/videos/christmas-event-clip.mp4'
 
 const REVIEWS = [
   {

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
+import photo0 from '../assets/photos/gallery/christmas-wreath-board.jpg'
 import photo1 from '../assets/photos/gallery/mixed-canapes-trio-spread.jpg'
 import photo2 from '../assets/photos/gallery/tuna-tartare-cucumber-cups.jpg'
 import photo3 from '../assets/photos/gallery/salmon-skewers-lime.jpg'
@@ -17,6 +18,7 @@ const CHECKLIST = [
 ]
 
 const PHOTOS = [
+  { src: photo0, alt: 'MIASO holiday charcuterie wreath with a red velvet ribbon, surrounded by Christmas decorations' },
   { src: photo1, alt: 'Three MIASO canapé trays arranged together with a floral accent' },
   { src: photo2, alt: 'Tuna tartare served in cucumber cups with sesame and sprouts' },
   { src: photo3, alt: 'Grilled salmon skewers with a lime wheel garnish' },
