@@ -40,19 +40,21 @@ export default function Hero({ onRequestQuote }) {
     <section className={`hero${isXmas ? ' hero--xmas' : ''}`} id="top">
       <div className="hero__grid">
         <div className="hero__intro">
-          <span
-            className={`pill pill--on-light reveal reveal--fast ${
-              eyebrow.visible ? 'reveal--visible' : ''
-            }`}
-            ref={eyebrow.ref}
-          >
-            {isXmas ? 'Christmas catering in Toronto\u00a0&\u00a0GTA' : 'Catering in Toronto &\u00a0GTA'}
-          </span>
+          {!isXmas && (
+            <span
+              className={`pill pill--on-light reveal reveal--fast ${
+                eyebrow.visible ? 'reveal--visible' : ''
+              }`}
+              ref={eyebrow.ref}
+            >
+              Catering in Toronto &amp;&nbsp;GTA
+            </span>
+          )}
           <h1
             className={`hero__title reveal ${headline.visible ? 'reveal--visible' : ''}`}
             ref={headline.ref}
           >
-            Corporate Catering That Makes Hosting&nbsp;Effortless
+            {isXmas ? 'Corporate Christmas Catering That Makes Hosting\u00a0Effortless' : 'Corporate Catering That Makes Hosting\u00a0Effortless'}
           </h1>
 
           <div className={`reveal ${rest.visible ? 'reveal--visible' : ''}`} ref={rest.ref}>
