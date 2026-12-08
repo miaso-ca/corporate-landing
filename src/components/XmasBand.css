@@ -1,5 +1,5 @@
 .xmas-band {
-  background: #5c1d1a; /* deep burgundy, from the brief (green or burgundy) */
+  background: var(--cta); /* site palette, same red as the bar-service card */
   color: var(--bg);
   margin-bottom: var(--section-gap);
 }
@@ -45,7 +45,7 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--accent);
+  background: var(--bg);
 }
 
 .xmas-band__gift {
@@ -67,7 +67,7 @@
   font-size: 22px;
   font-weight: 400;
   margin: 0 0 8px;
-  color: var(--accent);
+  color: var(--bg);
 }
 
 .xmas-band__gift p {
@@ -81,7 +81,7 @@
   grid-column: 1 / -1;
   justify-self: start;
   background: var(--bg);
-  color: #5c1d1a;
+  color: var(--cta);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.04em;

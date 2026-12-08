@@ -1,6 +1,6 @@
 .hero-xmas__grid {
   grid-template-columns: 1fr 1.1fr;
-  grid-template-rows: 1fr 1fr;
+  grid-template-rows: auto auto;
   grid-template-areas:
     'top collage'
     'actions collage';
@@ -10,7 +10,6 @@
 
 .hero-xmas__top {
   grid-area: top;
-  align-self: end;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -20,28 +19,35 @@
 
 .hero-xmas__actions {
   grid-area: actions;
-  align-self: start;
   padding-top: 14px;
 }
 
 .hero-xmas__collage {
   grid-area: collage;
+  align-self: stretch;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1.45fr 1fr;
+  grid-template-rows: 1fr 1fr;
   gap: 10px;
+  /* The collage takes its height from the text column next to it (it
+     stretches across both rows) instead of pushing the hero taller:
+     contain: size removes the images' own height from the row sizing. */
+  contain: size;
+  min-height: 380px;
 }
 
 .hero-xmas__collage img {
   width: 100%;
   height: 100%;
+  min-height: 0;
   object-fit: cover;
   border-radius: var(--radius);
-  aspect-ratio: 4 / 3;
 }
 
+/* one large photo on the left, two small ones stacked on the right */
 .hero-xmas__collage .hero-xmas__big {
-  grid-column: 1 / -1;
-  aspect-ratio: 16 / 10;
+  grid-column: 1;
+  grid-row: 1 / -1;
 }
 
 .hero-xmas__price {
@@ -67,11 +73,13 @@
       'actions';
     row-gap: 20px;
   }
-  .hero-xmas__top {
-    align-self: auto;
-  }
   .hero-xmas__actions {
     padding-top: 0;
+  }
+  .hero-xmas__collage {
+    contain: none;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
   }
 }
 
@@ -94,9 +102,7 @@
   .hero-xmas__collage {
     gap: 8px;
   }
-  .hero-xmas__collage .hero-xmas__big {
-    aspect-ratio: 16 / 11;
-  }
+
   .hero-xmas__top .hero__desc {
     max-width: none;
     margin-top: 10px;
