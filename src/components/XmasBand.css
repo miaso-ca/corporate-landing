@@ -107,7 +107,7 @@
   text-wrap: balance;
 }
 
-@media (max-width: 860px) {
+@media (max-width: 640px) {
   .xmas-band__inner {
     grid-template-columns: 1fr;
     padding: 40px 24px;
