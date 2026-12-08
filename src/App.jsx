@@ -12,7 +12,6 @@ import FinalForm from './components/FinalForm.jsx'
 import Footer from './components/Footer.jsx'
 import QuoteModal from './components/QuoteModal.jsx'
 import StickyCta from './components/StickyCta.jsx'
-import { isXmas } from './lib/campaign.js'
 
 export default function App() {
   const [quoteOpen, setQuoteOpen] = useState(false)
