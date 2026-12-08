@@ -48,7 +48,7 @@ export default function HeroXmas({ onRequestQuote }) {
           />
           <img
             src={giftPhoto}
-            alt="A MIASO gift box wrapped with a red ribbon and a thank-you card"
+            alt="Spinach pancake canapés with herb cream and an edible pansy on a silver tray"
             loading="eager"
           />
           <img

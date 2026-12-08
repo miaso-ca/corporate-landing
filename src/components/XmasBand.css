@@ -52,7 +52,9 @@
 .xmas-band__gift {
   display: flex;
   flex-direction: column;
-  max-width: 320px;
+  /* fills the right column (~500px on desktop), was capped at 320px */
+  width: 100%;
+  max-width: 520px;
   justify-self: end;
   gap: 12px;
 }
