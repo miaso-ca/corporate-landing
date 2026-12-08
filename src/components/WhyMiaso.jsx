@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
 import photo0 from '../assets/photos/gallery/christmas-wreath-board.jpg'
-import photo1 from '../assets/photos/gallery/christmas-table-nutcracker.jpg'
-import photo2 from '../assets/photos/gallery/christmas-gift-thankyou.jpg'
-import photo3 from '../assets/photos/gallery/christmas-tartlets.jpg'
-import photo4 from '../assets/photos/gallery/christmas-croissants.jpg'
+import photo1 from '../assets/photos/gallery/event-table-wide.jpg'
+import photo2 from '../assets/photos/gallery/event-bruschetta-cocktails.jpg'
+import photo3 from '../assets/photos/gallery/event-hummus-boats.jpg'
+import photo4 from '../assets/photos/gallery/event-service-table.jpg'
 
 const CHECKLIST = [
   'Prepared by our own team in a licensed commercial kitchen',
@@ -18,10 +18,10 @@ const CHECKLIST = [
 
 const PHOTOS = [
   { src: photo0, alt: 'MIASO holiday charcuterie wreath with a red velvet ribbon, surrounded by Christmas decorations' },
-  { src: photo1, alt: 'A holiday place setting with a beaded nutcracker ornament on a festive tablecloth' },
-  { src: photo2, alt: 'A MIASO holiday gift box wrapped in cellophane with a red velvet ribbon and a thank-you card' },
-  { src: photo3, alt: 'Prosciutto and fig tartlets with cream cheese, prepared by MIASO' },
-  { src: photo4, alt: 'Smoked salmon and cucumber croissant bites, prepared by MIASO' },
+  { src: photo1, alt: 'A full MIASO holiday buffet table styled with candles, greenery, red ribbons and a variety of canapés' },
+  { src: photo2, alt: 'Tomato bruschetta on a silver tray with festive cocktails garnished with edible flowers' },
+  { src: photo3, alt: 'Hummus boats garnished with baby carrots, broccolini and pea shoots on a silver platter' },
+  { src: photo4, alt: 'A MIASO team member serving guests at a holiday buffet decorated with candles and red ribbons' },
 ]
 
 function prefersReducedMotion() {
