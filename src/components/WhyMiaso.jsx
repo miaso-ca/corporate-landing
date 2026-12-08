@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
 import photo0 from '../assets/photos/gallery/christmas-wreath-board.jpg'
 import photo1 from '../assets/photos/gallery/christmas-gift-croissants.jpg'
-import photo2 from '../assets/photos/gallery/christmas-team-tartlets.jpg'
+import photo2 from '../assets/photos/gallery/christmas-tartlets-beet-cups.jpg'
 import photo3 from '../assets/photos/gallery/christmas-shrimp-cups.jpg'
 
 const CHECKLIST = [
@@ -18,7 +18,7 @@ const CHECKLIST = [
 const PHOTOS = [
   { src: photo0, alt: 'MIASO holiday charcuterie wreath with a red velvet ribbon, surrounded by Christmas decorations' },
   { src: photo1, alt: 'A holiday gift box with a red ribbon and a MIASO thank-you card, next to a tray of salmon croissant sandwiches' },
-  { src: photo2, alt: 'A MIASO team member holding a tray of beetroot carpaccio, next to prosciutto and fig tartlets' },
+  { src: photo2, alt: 'Prosciutto and fig tartlets next to beetroot carpaccio served in clear tasting cups' },
   { src: photo3, alt: 'Tempura shrimp in clear tasting cups, next to creamy appetizer cups with pesto and tomato' },
 ]
 
