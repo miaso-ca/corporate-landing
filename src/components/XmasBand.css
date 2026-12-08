@@ -61,7 +61,7 @@
 
 .xmas-band__gift img {
   width: 100%;
-  aspect-ratio: 5 / 2;
+  aspect-ratio: 3 / 1; /* the whole ultra-wide banner, no crop */
   object-fit: cover;
   border-radius: var(--radius);
 }
@@ -114,12 +114,9 @@
     grid-template-columns: 1fr;
     padding: 40px 24px;
   }
-  .xmas-band__gift img {
-    aspect-ratio: 4 / 3; /* the whole source crop, no extra zoom */
-  }
   .xmas-band__gift {
-    max-width: 300px;
-    justify-self: start;
+    max-width: none;
+    justify-self: stretch;
   }
 }
 

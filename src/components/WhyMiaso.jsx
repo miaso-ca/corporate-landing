@@ -2,11 +2,11 @@ import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
 import { HeroVideo } from './Hero.jsx'
 import { isXmas } from '../lib/campaign.js'
-import photo1 from '../assets/photos/gallery/event-bruschetta-cocktails.jpg'
+import photo1 from '../assets/photos/gallery/event-skewers-mirror.jpg'
 import photo2 from '../assets/photos/gallery/event-blini-miaso-card.jpg'
 import photo3 from '../assets/photos/gallery/event-tartlets.jpg'
 import photo4 from '../assets/photos/gallery/event-hummus-veg-tartlets.jpg'
-import photo5 from '../assets/photos/gallery/event-service-table.jpg'
+import photo5 from '../assets/photos/gallery/event-cake-macarons.jpg'
 
 const CHECKLIST = [
   'Prepared by our own team in a licensed commercial kitchen',
@@ -19,11 +19,11 @@ const CHECKLIST = [
 ]
 
 const PHOTOS = [
-  { src: photo1, alt: 'Tomato bruschetta on a silver tray with festive cocktails garnished with edible flowers' },
+  { src: photo1, alt: 'Grilled chicken skewers lined up on a mirrored table beside evergreens and red ribbons' },
   { src: photo2, alt: 'Pea pancakes with avocado cream on an ornate silver tray, beside a MIASO card and red tassel trim' },
   { src: photo3, alt: 'Prosciutto and fig tartlets with cream cheese, prepared by MIASO' },
   { src: photo4, alt: 'Hummus tartlets garnished with fresh thyme, surrounded by rainbow carrot, celery and cucumber crudités and edible pansies' },
-  { src: photo5, alt: 'A MIASO team member serving guests at a holiday buffet decorated with candles and red ribbons' },
+  { src: photo5, alt: 'Lemon pound cake slices and logo macarons on a black mirror with red tassel trim' },
 ]
 
 function prefersReducedMotion() {
