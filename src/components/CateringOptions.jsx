@@ -19,7 +19,7 @@ const OPTIONS = [
     bestFor: 'meetings, training days, office celebrations',
     photo: gatheringPhoto,
     photoPosition: '50% 50%',
-    alt: 'A MIASO holiday buffet with candles, evergreen branches and red berries, with canapes and salads',
+    alt: 'Mini croissant sandwiches with smoked salmon, cream cheese and cucumber, prepared by MIASO',
   },
   {
     title: 'Shareable Platters',

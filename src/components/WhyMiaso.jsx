@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
 import photo1 from '../assets/photos/gallery/event-bruschetta-cocktails.jpg'
 import photo2 from '../assets/photos/gallery/event-tartlets.jpg'
-import photo3 from '../assets/photos/gallery/event-table-nutcracker.jpg'
+import photo3 from '../assets/photos/gallery/event-hummus-veg-tartlets.jpg'
 import photo4 from '../assets/photos/gallery/event-service-table.jpg'
 import photo5 from '../assets/photos/gallery/event-blini-miaso-card.jpg'
 
@@ -19,7 +19,7 @@ const CHECKLIST = [
 const PHOTOS = [
   { src: photo1, alt: 'Tomato bruschetta on a silver tray with festive cocktails garnished with edible flowers' },
   { src: photo2, alt: 'Prosciutto and fig tartlets with cream cheese, prepared by MIASO' },
-  { src: photo3, alt: 'A holiday place setting with a beaded nutcracker ornament on a festive tablecloth' },
+  { src: photo3, alt: 'Hummus tartlets garnished with fresh thyme, surrounded by rainbow carrot, celery and cucumber crudités and edible pansies' },
   { src: photo4, alt: 'A MIASO team member serving guests at a holiday buffet decorated with candles and red ribbons' },
   { src: photo5, alt: 'Pea pancakes with avocado cream on an ornate silver tray, beside a MIASO card and red tassel trim' },
 ]
