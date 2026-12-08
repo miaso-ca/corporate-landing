@@ -1,5 +1,5 @@
 .xmas-band {
-  background: #1f3a2b;
+  background: #5c1d1a; /* deep burgundy, from the brief (green or burgundy) */
   color: var(--bg);
   margin-bottom: var(--section-gap);
 }
@@ -80,8 +80,8 @@
 .xmas-band__cta {
   grid-column: 1 / -1;
   justify-self: start;
-  background: var(--cta);
-  color: #fff;
+  background: var(--bg);
+  color: #5c1d1a;
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.04em;
