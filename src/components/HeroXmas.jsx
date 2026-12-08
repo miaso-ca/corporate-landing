@@ -1,7 +1,7 @@
 import './HeroXmas.css'
-import tablePhoto from '../assets/photos/xmas-table-portrait.webp'
-import macaronsPhoto from '../assets/photos/xmas-macarons.webp'
-import rowanPhoto from '../assets/photos/xmas-rowan-detail.webp'
+import wreathPhoto from '../assets/photos/xmas-hero-wreath.webp'
+import giftPhoto from '../assets/photos/xmas-hero-gift.webp'
+import skewersPhoto from '../assets/photos/xmas-hero-skewers.webp'
 import useReveal from '../hooks/useReveal.js'
 
 // Christmas first screen, rendered instead of <Hero /> only in the
@@ -43,17 +43,17 @@ export default function HeroXmas({ onRequestQuote }) {
         <div className={cls(media, 'hero-xmas__collage')} ref={media.ref}>
           <img
             className="hero-xmas__big"
-            src={tablePhoto}
-            alt="MIASO holiday table: bruschetta on a silver tray, cocktails and festive decor"
+            src={wreathPhoto}
+            alt="Christmas charcuterie wreath with a red ribbon, cheese, cured meats and fruit"
           />
           <img
-            src={macaronsPhoto}
-            alt="Macarons printed with a company logo"
+            src={giftPhoto}
+            alt="A MIASO gift box wrapped with a red ribbon and a thank-you card"
             loading="eager"
           />
           <img
-            src={rowanPhoto}
-            alt="Holiday table decor: red rowan berries in a silver vase with ribbons and candles"
+            src={skewersPhoto}
+            alt="Grilled chicken skewers served on a mirror at a holiday event"
             loading="eager"
           />
         </div>
