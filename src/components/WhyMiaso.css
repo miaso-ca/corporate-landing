@@ -155,3 +155,9 @@
     box-shadow: 0 14px 34px rgba(43, 31, 20, 0.16);
   }
 }
+
+/* Christmas variant only: the founder video moved here from the hero. */
+.why-miaso__founder {
+  max-width: 720px;
+  margin: 0 auto 48px;
+}

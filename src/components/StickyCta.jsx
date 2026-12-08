@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import './StickyCta.css'
+import { isXmas } from '../lib/campaign.js'
 
 export default function StickyCta({ onRequestQuote }) {
   const [visible, setVisible] = useState(false)
@@ -19,7 +20,7 @@ export default function StickyCta({ onRequestQuote }) {
   return (
     <div className={`sticky-cta ${visible ? 'sticky-cta--visible' : ''}`} aria-hidden={!visible}>
       <button className="btn sticky-cta__btn" type="button" onClick={onRequestQuote}>
-        Request a Corporate Quote
+        {isXmas ? 'Book your holiday\u00a0party' : 'Request a Corporate\u00a0Quote'}
       </button>
     </div>
   )

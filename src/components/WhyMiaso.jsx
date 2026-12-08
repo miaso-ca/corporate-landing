@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
+import { HeroVideo } from './Hero.jsx'
+import { isXmas } from '../lib/campaign.js'
 import photo1 from '../assets/photos/gallery/event-bruschetta-cocktails.jpg'
 import photo2 from '../assets/photos/gallery/event-blini-miaso-card.jpg'
 import photo3 from '../assets/photos/gallery/event-tartlets.jpg'
@@ -85,6 +87,12 @@ export default function WhyMiaso() {
           around your venue, guests and budget, so you can focus on hosting.
         </p>
       </div>
+
+      {isXmas && (
+        <div className="why-miaso__founder">
+          <HeroVideo />
+        </div>
+      )}
 
       <div className="why-miaso">
         <PhotoCarousel photos={PHOTOS} />

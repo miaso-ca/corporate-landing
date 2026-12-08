@@ -3,9 +3,8 @@ import './Hero.css'
 import videoPoster from '../assets/photos/hero-video-poster.jpg'
 import valentinaIntro from '../assets/videos/valentina-intro.mp4'
 import useReveal from '../hooks/useReveal.js'
-import { isXmas } from '../lib/campaign.js'
 
-function HeroVideo() {
+export function HeroVideo() {
   const [playing, setPlaying] = useState(false)
   const media = useReveal({ immediate: true, delay: 400 })
 
@@ -37,24 +36,22 @@ export default function Hero({ onRequestQuote }) {
   const rest = useReveal({ immediate: true, delay: 460 })
 
   return (
-    <section className={`hero${isXmas ? ' hero--xmas' : ''}`} id="top">
+    <section className="hero" id="top">
       <div className="hero__grid">
         <div className="hero__intro">
-          {!isXmas && (
-            <span
-              className={`pill pill--on-light reveal reveal--fast ${
-                eyebrow.visible ? 'reveal--visible' : ''
-              }`}
-              ref={eyebrow.ref}
-            >
-              Catering in Toronto &amp;&nbsp;GTA
-            </span>
-          )}
+          <span
+            className={`pill pill--on-light reveal reveal--fast ${
+              eyebrow.visible ? 'reveal--visible' : ''
+            }`}
+            ref={eyebrow.ref}
+          >
+            Catering in Toronto &amp;&nbsp;GTA
+          </span>
           <h1
             className={`hero__title reveal ${headline.visible ? 'reveal--visible' : ''}`}
             ref={headline.ref}
           >
-            {isXmas ? 'Corporate Christmas Catering That Makes Hosting\u00a0Effortless' : 'Corporate Catering That Makes Hosting\u00a0Effortless'}
+            Corporate Catering That Makes Hosting&nbsp;Effortless
           </h1>
 
           <div className={`reveal ${rest.visible ? 'reveal--visible' : ''}`} ref={rest.ref}>
@@ -65,7 +62,7 @@ export default function Hero({ onRequestQuote }) {
             </p>
             <div className="hero__actions">
               <button className="btn" type="button" onClick={onRequestQuote}>
-                {isXmas ? 'Book your holiday\u00a0party' : 'Request a Corporate\u00a0Quote'}
+                Request a Corporate&nbsp;Quote
               </button>
             </div>
             <div className="hero__trust">

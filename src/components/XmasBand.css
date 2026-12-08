@@ -1,0 +1,121 @@
+.xmas-band {
+  background: #1f3a2b;
+  color: var(--bg);
+  margin-bottom: var(--section-gap);
+}
+
+.xmas-band__inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+
+.xmas-band__title {
+  color: var(--bg);
+  font-size: clamp(26px, 3vw, 36px);
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.xmas-band__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.xmas-band__list li {
+  position: relative;
+  padding-left: 22px;
+}
+
+.xmas-band__list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.xmas-band__gift {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.xmas-band__gift img {
+  flex: 0 0 44%;
+  width: 44%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.xmas-band__gift-title {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0 0 8px;
+  color: var(--accent);
+}
+
+.xmas-band__gift p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.xmas-band__cta {
+  grid-column: 1 / -1;
+  justify-self: start;
+  background: var(--cta);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 14px 26px;
+  border-radius: var(--radius-sm);
+}
+
+.xmas-bridge {
+  max-width: 1120px;
+  /* pull the regular section heading up under this one */
+  margin: 0 auto -48px;
+  padding: 0 24px;
+}
+
+.xmas-bridge h2 {
+  font-size: clamp(24px, 2.8vw, 32px);
+  line-height: 1.2;
+  max-width: 640px;
+  text-wrap: balance;
+}
+
+@media (max-width: 720px) {
+  .xmas-band__inner {
+    grid-template-columns: 1fr;
+    padding: 40px 24px;
+  }
+  .xmas-band__gift {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .xmas-band__gift img {
+    flex: none;
+    width: 100%;
+  }
+}

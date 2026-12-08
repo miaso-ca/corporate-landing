@@ -12,7 +12,8 @@ import FinalForm from './components/FinalForm.jsx'
 import Footer from './components/Footer.jsx'
 import QuoteModal from './components/QuoteModal.jsx'
 import StickyCta from './components/StickyCta.jsx'
-import XmasOffer from './components/XmasOffer.jsx'
+import HeroXmas from './components/HeroXmas.jsx'
+import XmasBand from './components/XmasBand.jsx'
 import { isXmas } from './lib/campaign.js'
 
 export default function App() {
@@ -44,9 +45,13 @@ export default function App() {
         <HolidayBar />
         <Nav onRequestQuote={() => setQuoteOpen(true)} />
       </div>
-      <Hero onRequestQuote={() => setQuoteOpen(true)} />
+      {isXmas ? (
+        <HeroXmas onRequestQuote={() => setQuoteOpen(true)} />
+      ) : (
+        <Hero onRequestQuote={() => setQuoteOpen(true)} />
+      )}
       <StatsBar />
-      {isXmas && <XmasOffer />}
+      {isXmas && <XmasBand />}
       <CateringOptions />
       <WhyMiaso />
       <HowItWorks onRequestQuote={() => setQuoteOpen(true)} />
