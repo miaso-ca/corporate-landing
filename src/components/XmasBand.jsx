@@ -6,12 +6,11 @@ import './XmasBand.css'
 // the festive offer band under the first screen, then the heading that
 // leads into the regular catering cards.
 //
-// Package contents: the client (Olha) is sending the confirmed menu list
-// after Valentina approves it. Until then the left column lists only the
-// terms already confirmed (price, minimum, date rule, delivery/setup).
+// Package contents as confirmed by the client (Olha): $55/guest, minimum 25.
 const POINTS = [
   '$55 per guest',
-  'From 20 guests',
+  '8 dishes from our catering menu — or 6 dishes + mocktails',
+  'From 25 guests',
   'Any event date — even in January',
   'Delivery and setup across Toronto & the GTA',
 ]

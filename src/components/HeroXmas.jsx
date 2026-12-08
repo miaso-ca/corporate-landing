@@ -34,7 +34,7 @@ export default function HeroXmas({ onRequestQuote }) {
               $55 per guest + complimentary macarons with your company&nbsp;logo
             </p>
             <p className="hero__desc">
-              Book by December 20 — celebrate anytime, even in January. From 20&nbsp;guests,
+              Book by December 20 — celebrate anytime, even in January. From 25&nbsp;guests,
               with delivery and setup across Toronto&nbsp;&amp; the&nbsp;GTA.
             </p>
           </div>
