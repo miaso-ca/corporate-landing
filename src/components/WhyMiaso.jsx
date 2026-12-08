@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
-import photo1 from '../assets/photos/gallery/event-candles-greenery-spread.jpg'
-import photo2 from '../assets/photos/gallery/event-bruschetta-cocktails.jpg'
-import photo3 from '../assets/photos/gallery/event-styling-details.jpg'
+import photo1 from '../assets/photos/gallery/event-bruschetta-cocktails.jpg'
+import photo2 from '../assets/photos/gallery/event-candles-greenery-spread.jpg'
+import photo3 from '../assets/photos/gallery/event-table-nutcracker.jpg'
 import photo4 from '../assets/photos/gallery/event-service-table.jpg'
 import photo5 from '../assets/photos/gallery/event-blini-miaso-card.jpg'
 
@@ -17,9 +17,9 @@ const CHECKLIST = [
 ]
 
 const PHOTOS = [
-  { src: photo1, alt: 'A MIASO holiday buffet with candles, evergreen branches, red berries and a spread of canapés, salads and desserts' },
-  { src: photo2, alt: 'Tomato bruschetta on a silver tray with festive cocktails garnished with edible flowers' },
-  { src: photo3, alt: 'Holiday table styling by MIASO: winterberry branches in a silver vase, candles with red velvet ribbons and a MIASO QR card' },
+  { src: photo1, alt: 'Tomato bruschetta on a silver tray with festive cocktails garnished with edible flowers' },
+  { src: photo2, alt: 'A MIASO holiday buffet with candles, evergreen branches, red berries and a spread of canapés, salads and desserts' },
+  { src: photo3, alt: 'A holiday place setting with a beaded nutcracker ornament on a festive tablecloth' },
   { src: photo4, alt: 'A MIASO team member serving guests at a holiday buffet decorated with candles and red ribbons' },
   { src: photo5, alt: 'Pea pancakes with avocado cream on an ornate silver tray, beside a MIASO card and red tassel trim' },
 ]

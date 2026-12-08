@@ -3,59 +3,48 @@ import QuickCaptureForm from './QuickCaptureForm.jsx'
 import useReveal from '../hooks/useReveal.js'
 import { setPreselect } from '../lib/preselect.js'
 import { trackCardClick } from '../lib/analytics.js'
-import lunchesPhoto from '../assets/photos/catering-lunches-venue.jpg'
-import platterSpreadPhoto from '../assets/photos/catering-platter-tray.webp'
+import gatheringPhoto from '../assets/photos/catering-holiday-gathering.webp'
+import grazingPhoto from '../assets/photos/catering-grazing-wreath.webp'
+import giftingPhoto from '../assets/photos/catering-team-gifting.webp'
 import fullserviceTableWidePhoto from '../assets/photos/catering-fullservice-christmas.webp'
-import cupsLineupPhoto from '../assets/photos/catering-cups-lineup.webp'
 import cartWidePhoto from '../assets/photos/catering-cart-wide.webp'
 
 const OPTIONS = [
   {
-    title: 'Office Lunches & Drop-Off Catering',
+    title: 'Office Gatherings & Holiday Parties',
     priceLine: 'Coffee breaks from $13.50/guest',
     minimum: null,
     description:
-      'Individual lunch boxes, power bowls, grazing boats, cups and sharing platters for meetings, training days, staff appreciation and office celebrations.',
-    bestFor: 'meetings, training days, office celebrations',
-    photo: lunchesPhoto,
-    // ponytail: portrait source is a wide venue shot with a tall angled
-    // wood-beam ceiling over the top ~55% - the 16:9 crop can't include
-    // both that and the food, so bias hard toward the bottom to show the
-    // cheese board, caprese skewers, charcuterie platter and dip bowl.
-    photoPosition: '50% 95%',
-    alt: 'Cheese board, caprese skewers and charcuterie platter spread on wood tables in a modern venue',
+      'Boxed lunches, power bowls, grazing boats and sharing platters for office gatherings, meetings, staff appreciation and holiday parties.',
+    bestFor: 'office gatherings, holiday parties, meetings',
+    photo: gatheringPhoto,
+    photoPosition: '50% 50%',
+    alt: 'Hummus boats garnished with baby carrots, broccolini and pea shoots on a silver platter',
   },
   {
-    title: 'Shareable Platters',
+    title: 'Grazing Platters & Drop-Off Catering',
     priceLine: null,
     minimum: 'No minimum',
     description:
-      'Beautifully styled spreads featuring cheeses, charcuterie, seasonal fruit, artisanal breads and optional hot bites — ideal for networking events, client receptions and open houses.',
-    bestFor: 'networking events, client receptions',
-    photo: platterSpreadPhoto,
-    // ponytail: Olya flagged the previous photo as a table setup, not a
-    // platter — this card is titled "Shareable Platters" so the photo
-    // needs to actually show one. Overhead flat-lay of the wooden tray
-    // itself, edge-to-edge, no ambiguity.
+      'Beautifully styled platters and boxes with cheeses, charcuterie, seasonal fruit, artisanal breads and optional hot bites, delivered ready to serve — ideal for networking events, client receptions and open houses.',
+    bestFor: 'networking events, client receptions',
+    photo: grazingPhoto,
     photoPosition: '50% 50%',
-    alt: 'Overhead view of a wooden charcuterie platter with cheese, cured meats, fruit and crackers, styled edge to edge',
+    alt: 'A holiday charcuterie wreath with a red ribbon being placed on a festive table',
   },
   {
-    title: 'Individual Cups & Boats',
+    title: 'Individually Packed Treats & Team Gifting',
     priceLine: 'From $14.50 each, down to $12 at 200+',
-    minimum: '10 cups',
+    minimum: '10 cups',
     description:
-      'Individually portioned charcuterie cups and grazing boats, prepared for easy serving at meetings, conferences, networking events and team celebrations. A polished, convenient option with minimal setup and cleanup.',
-    bestFor: 'meetings, networking events, team celebrations',
-    // ponytail: client sent an even stronger shot - five cups lined up
-    // instead of one, better conveys "corporate catering at scale".
-    // Source is 3:2, close to 16:9 already, only ~10% crop needed.
-    photo: cupsLineupPhoto,
+      'Individually portioned charcuterie cups, grazing boats, lunch boxes and power bowls — easy to serve at meetings and conferences, or to send as a thoughtful team or client gift. Minimal setup and cleanup.',
+    bestFor: 'team gifting, meetings, conferences',
+    photo: giftingPhoto,
     photoPosition: '50% 50%',
-    alt: 'Five MIASO-branded kraft cups filled with charcuterie, cheese, fruit and breadsticks lined up in a row',
+    alt: 'A MIASO gift box wrapped in cellophane with a red velvet ribbon and a thank-you card',
   },
   {
-    title: 'Mobile Cart',
+    title: 'Mobile Cart Live Service',
     priceLine: 'From $22/guest + setup · 2-hour staffed service',
     minimum: null,
     description:

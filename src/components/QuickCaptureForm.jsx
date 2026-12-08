@@ -3,10 +3,10 @@ import { submitLead } from '../lib/submitLead.js'
 import './QuickCaptureForm.css'
 
 const CATERING_FORMATS = [
-  'Office Lunches & Drop-Off Catering',
-  'Shareable Platters',
-  'Individual Cups & Boats',
-  'Mobile Cart',
+  'Office Gatherings & Holiday Parties',
+  'Grazing Platters & Drop-Off Catering',
+  'Individually Packed Treats & Team Gifting',
+  'Mobile Cart Live Service',
   'Full-Service Catering',
   'Catering + Bar Service',
   'Not sure yet',

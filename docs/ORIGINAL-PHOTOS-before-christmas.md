@@ -33,3 +33,6 @@
 
 ### Доповнення 4 (2026-12-07)
 Карусель WhyMiaso: рамка НЕ змінювалась (початкова: ~512×381 на десктопі, 16:10 на мобільному). П'ять різних слайдів (всі горизонтальні): `christmas-wreath-board`, `event-candles-greenery-spread`, `event-bruschetta-cocktails`, `event-styling-details`, `event-service-table`, `event-blini-miaso-card` (фото, надіслані власником 2026-12-07). Картка Full-Service: одне широке фото всього святкового столу (`catering-fullservice-christmas.webp`). Відкат — тег `backup-before-christmas-photos`.
+
+### Доповнення 5 (2026-12-07)
+Картки форматів перейменовано за пропозицією Валі: Office Gatherings & Holiday Parties / Grazing Platters & Drop-Off Catering / Individually Packed Treats & Team Gifting / Mobile Cart Live Service (Full-Service без змін). Нові фото карток: `catering-holiday-gathering.webp`, `catering-grazing-wreath.webp`, `catering-team-gifting.webp`. Старі файли карток (`catering-lunches-venue.jpg`, `catering-platter-tray.webp`, `catering-cups-lineup.webp`) лишились в `src/assets/photos/` — для відкату поверніть імпорти та старі назви в `CateringOptions.jsx`, `QuickCaptureForm.jsx`, `FinalForm.jsx`. Карусель: порядок брускети → свічки → тарілка з лускунчиком → обслуговування → млинці.
