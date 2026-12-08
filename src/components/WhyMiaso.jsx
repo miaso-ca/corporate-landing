@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
-import photo0 from '../assets/photos/gallery/christmas-wreath-board.jpg'
-import photo1 from '../assets/photos/gallery/event-table-wide.jpg'
+import photo1 from '../assets/photos/gallery/event-hummus-boats.jpg'
 import photo2 from '../assets/photos/gallery/event-bruschetta-cocktails.jpg'
-import photo3 from '../assets/photos/gallery/event-hummus-boats.jpg'
+import photo3 from '../assets/photos/gallery/event-styling-details.jpg'
 import photo4 from '../assets/photos/gallery/event-service-table.jpg'
+import photo5 from '../assets/photos/gallery/event-blini-miaso-card.jpg'
 
 const CHECKLIST = [
   'Prepared by our own team in a licensed commercial kitchen',
@@ -17,11 +17,11 @@ const CHECKLIST = [
 ]
 
 const PHOTOS = [
-  { src: photo0, alt: 'MIASO holiday charcuterie wreath with a red velvet ribbon, surrounded by Christmas decorations' },
-  { src: photo1, alt: 'A full MIASO holiday buffet table styled with candles, greenery, red ribbons and a variety of canapés' },
+  { src: photo1, alt: 'Hummus boats garnished with baby carrots, broccolini and pea shoots on a silver platter' },
   { src: photo2, alt: 'Tomato bruschetta on a silver tray with festive cocktails garnished with edible flowers' },
-  { src: photo3, alt: 'Hummus boats garnished with baby carrots, broccolini and pea shoots on a silver platter' },
+  { src: photo3, alt: 'Holiday table styling by MIASO: winterberry branches in a silver vase, candles with red velvet ribbons and a MIASO QR card' },
   { src: photo4, alt: 'A MIASO team member serving guests at a holiday buffet decorated with candles and red ribbons' },
+  { src: photo5, alt: 'Pea pancakes with avocado cream on an ornate silver tray, beside a MIASO card and red tassel trim' },
 ]
 
 function prefersReducedMotion() {
