@@ -88,13 +88,8 @@ export default function WhyMiaso() {
         </p>
       </div>
 
-      {isXmas && (
-        <div className="why-miaso__founder">
-          <HeroVideo />
-        </div>
-      )}
-
-      <div className="why-miaso">
+      <div className={`why-miaso${isXmas ? ' why-miaso--xmas' : ''}`}>
+        {isXmas && <HeroVideo />}
         <PhotoCarousel photos={PHOTOS} />
 
         <ul className="why-miaso__checklist">

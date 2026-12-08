@@ -156,8 +156,26 @@
   }
 }
 
-/* Christmas variant only: the founder video moved here from the hero. */
-.why-miaso__founder {
-  max-width: 720px;
-  margin: 0 auto 48px;
+/* Christmas variant only: the founder video moved here from the hero.
+   Video and photo carousel sit side by side as two equal cards, the
+   checklist runs full width underneath in two columns. */
+.why-miaso--xmas {
+  align-items: start;
+}
+
+.why-miaso--xmas .why-miaso__photo-frame {
+  aspect-ratio: 16 / 9.3; /* same ratio as .hero__video, so the two cards match */
+}
+
+.why-miaso--xmas .why-miaso__checklist {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 48px;
+}
+
+@media (max-width: 720px) {
+  .why-miaso--xmas .why-miaso__checklist {
+    grid-template-columns: 1fr;
+  }
 }

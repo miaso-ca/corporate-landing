@@ -1,5 +1,5 @@
 import './HeroXmas.css'
-import tablePhoto from '../assets/photos/catering-fullservice-christmas.webp'
+import tablePhoto from '../assets/photos/xmas-table-portrait.webp'
 import macaronsPhoto from '../assets/photos/xmas-macarons.webp'
 import rowanPhoto from '../assets/photos/xmas-rowan-detail.webp'
 import useReveal from '../hooks/useReveal.js'
