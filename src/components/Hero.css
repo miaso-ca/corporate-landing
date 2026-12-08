@@ -157,3 +157,8 @@
     font-size: 11px;
   }
 }
+
+/* Never leave a single word alone on the second line of the eyebrow. */
+.hero__intro .pill {
+  text-wrap: balance;
+}
