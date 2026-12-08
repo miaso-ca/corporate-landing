@@ -3,10 +3,10 @@ import QuickCaptureForm from './QuickCaptureForm.jsx'
 import useReveal from '../hooks/useReveal.js'
 import { setPreselect } from '../lib/preselect.js'
 import { trackCardClick } from '../lib/analytics.js'
-import gatheringPhoto from '../assets/photos/catering-holiday-gathering.webp'
-import grazingPhoto from '../assets/photos/catering-grazing-wreath.webp'
-import giftingPhoto from '../assets/photos/catering-team-gifting.webp'
+import lunchesPhoto from '../assets/photos/catering-lunches-venue.jpg'
+import platterSpreadPhoto from '../assets/photos/catering-platter-tray.webp'
 import fullserviceTableWidePhoto from '../assets/photos/catering-fullservice-christmas.webp'
+import cupsLineupPhoto from '../assets/photos/catering-cups-lineup.webp'
 import cartWidePhoto from '../assets/photos/catering-cart-wide.webp'
 
 const OPTIONS = [
@@ -17,9 +17,13 @@ const OPTIONS = [
     description:
       'Individual lunch boxes, power bowls, grazing boats, cups and sharing platters for meetings, training days, staff appreciation and office celebrations.',
     bestFor: 'meetings, training days, office celebrations',
-    photo: gatheringPhoto,
-    photoPosition: '50% 50%',
-    alt: 'Tomato bruschetta on a silver tray beside festive cocktails garnished with rosemary and edible flowers on a styled holiday table',
+    photo: lunchesPhoto,
+    // ponytail: portrait source is a wide venue shot with a tall angled
+    // wood-beam ceiling over the top ~55% - the 16:9 crop can't include
+    // both that and the food, so bias hard toward the bottom to show the
+    // cheese board, caprese skewers, charcuterie platter and dip bowl.
+    photoPosition: '50% 95%',
+    alt: 'Cheese board, caprese skewers and charcuterie platter spread on wood tables in a modern venue',
   },
   {
     title: 'Shareable Platters',
@@ -28,9 +32,13 @@ const OPTIONS = [
     description:
       'Beautifully styled spreads featuring cheeses, charcuterie, seasonal fruit, artisanal breads and optional hot bites — ideal for networking events, client receptions and open houses.',
     bestFor: 'networking events, client receptions',
-    photo: grazingPhoto,
+    photo: platterSpreadPhoto,
+    // ponytail: Olya flagged the previous photo as a table setup, not a
+    // platter — this card is titled "Shareable Platters" so the photo
+    // needs to actually show one. Overhead flat-lay of the wooden tray
+    // itself, edge-to-edge, no ambiguity.
     photoPosition: '50% 50%',
-    alt: 'A holiday charcuterie wreath with a red ribbon being placed on a festive table',
+    alt: 'Overhead view of a wooden charcuterie platter with cheese, cured meats, fruit and crackers, styled edge to edge',
   },
   {
     title: 'Individual Cups & Boats',
@@ -39,9 +47,12 @@ const OPTIONS = [
     description:
       'Individually portioned charcuterie cups and grazing boats, prepared for easy serving at meetings, conferences, networking events and team celebrations. A polished, convenient option with minimal setup and cleanup.',
     bestFor: 'meetings, networking events, team celebrations',
-    photo: giftingPhoto,
+    // ponytail: client sent an even stronger shot - five cups lined up
+    // instead of one, better conveys "corporate catering at scale".
+    // Source is 3:2, close to 16:9 already, only ~10% crop needed.
+    photo: cupsLineupPhoto,
     photoPosition: '50% 50%',
-    alt: 'A MIASO gift box wrapped in cellophane with a red velvet ribbon and a thank-you card',
+    alt: 'Five MIASO-branded kraft cups filled with charcuterie, cheese, fruit and breadsticks lined up in a row',
   },
   {
     title: 'Mobile Cart',
