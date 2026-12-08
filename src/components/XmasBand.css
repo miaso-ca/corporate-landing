@@ -7,7 +7,7 @@
 .xmas-band__inner {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 48px 24px;
+  padding: 32px 24px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px clamp(32px, 5vw, 64px);
@@ -18,7 +18,7 @@
   color: var(--bg);
   font-size: clamp(26px, 3vw, 36px);
   line-height: 1.15;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
   text-wrap: balance;
 }
 
@@ -28,9 +28,9 @@
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 6px;
   font-size: 15px;
-  line-height: 1.5;
+  line-height: 1.4;
 }
 
 .xmas-band__list li {
@@ -52,23 +52,23 @@
 .xmas-band__gift {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  max-width: 440px;
+  max-width: 320px;
   justify-self: end;
+  gap: 12px;
 }
 
 .xmas-band__gift img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 5 / 2;
   object-fit: cover;
   border-radius: var(--radius);
 }
 
 .xmas-band__gift-title {
   font-family: var(--font-serif);
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 400;
-  margin: 0 0 8px;
+  margin: 0 0 4px;
   color: var(--bg);
 }
 
@@ -81,7 +81,7 @@
 
 .xmas-band__cta {
   display: inline-block;
-  margin-top: 28px;
+  margin-top: 20px;
   background: var(--bg);
   color: var(--cta);
   font-size: 13px;
@@ -89,7 +89,7 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
   text-decoration: none;
-  padding: 14px 26px;
+  padding: 12px 24px;
   border-radius: var(--radius-sm);
 }
 
@@ -113,7 +113,7 @@
     padding: 40px 24px;
   }
   .xmas-band__gift img {
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 9;
   }
   .xmas-band__gift {
     max-width: none;
