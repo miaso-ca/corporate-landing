@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
 import photo0 from '../assets/photos/gallery/christmas-wreath-board.jpg'
-import photo1 from '../assets/photos/gallery/mixed-canapes-trio-spread.jpg'
-import photo2 from '../assets/photos/gallery/tuna-tartare-cucumber-cups.jpg'
-import photo3 from '../assets/photos/gallery/salmon-skewers-lime.jpg'
-import photo4 from '../assets/photos/gallery/prosciutto-blackberry-brie-skewers.jpg'
-import photo5 from '../assets/photos/gallery/cheese-skewers-mirror.jpg'
+import photo1 from '../assets/photos/gallery/christmas-gift-basket-thank-you.jpg'
+import photo2 from '../assets/photos/gallery/christmas-wreath-pine-candy-canes.jpg'
+import photo3 from '../assets/photos/gallery/christmas-salmon-croissants.jpg'
+import photo4 from '../assets/photos/gallery/christmas-fruit-platter-closeup.jpg'
+import photo5 from '../assets/photos/gallery/christmas-wreath-tree-hatbox.jpg'
 
 const CHECKLIST = [
   'Prepared by our own team in a licensed commercial kitchen',
@@ -19,11 +19,11 @@ const CHECKLIST = [
 
 const PHOTOS = [
   { src: photo0, alt: 'MIASO holiday charcuterie wreath with a red velvet ribbon, surrounded by Christmas decorations' },
-  { src: photo1, alt: 'Three MIASO canapé trays arranged together with a floral accent' },
-  { src: photo2, alt: 'Tuna tartare served in cucumber cups with sesame and sprouts' },
-  { src: photo3, alt: 'Grilled salmon skewers with a lime wheel garnish' },
-  { src: photo4, alt: 'Prosciutto-wrapped brie skewers topped with blackberry' },
-  { src: photo5, alt: 'Assorted cheese skewers with thyme sprigs' },
+  { src: photo1, alt: 'Holiday charcuterie gift box wrapped with a red ribbon and a MIASO thank-you card' },
+  { src: photo2, alt: 'Charcuterie wreath on a white board surrounded by pine branches, candy canes and a nutcracker' },
+  { src: photo3, alt: 'Smoked salmon and cucumber croissant sandwiches served at a corporate holiday event' },
+  { src: photo4, alt: 'Fresh fruit platter with kiwi, grapes, strawberries and dragon fruit' },
+  { src: photo5, alt: 'Close-up of a holiday charcuterie wreath with cured meats, cheese, figs and berries' },
 ]
 
 function prefersReducedMotion() {

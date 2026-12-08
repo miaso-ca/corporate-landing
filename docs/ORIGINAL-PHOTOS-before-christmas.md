@@ -23,3 +23,7 @@
 | Відео «Trusted for Events…» | `client-event-clip.mp4` | `christmas-event-clip.mp4` (14.7 с, 6 кадрів, fade-переходи) |
 
 Старі файли залишені в `src/assets`. Відкат: `git revert <commit>` або `git checkout backup-before-christmas-photos`.
+
+### Доповнення (2026-12-07, друга ітерація)
+- Карусель «You Manage the Event»: усі 5 старих літніх фото замінено різдвяними (6 слайдів: `christmas-*.jpg` у `gallery/`). Старі `gallery/*.jpg` лишились у репо — для відкату поверни імпорти в `WhyMiaso.jsx`.
+- Картка Full-Service: тепер тріптих (банкетна вітрина з гостями + фруктова вітрина + святковий стіл), щоб показати масштаб.

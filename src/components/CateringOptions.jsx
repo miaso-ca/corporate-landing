@@ -87,7 +87,7 @@ const OPTIONS = [
     // it replaces.
     photo: fullserviceTableWidePhoto,
     photoPosition: '50% 50%',
-    alt: 'MIASO holiday charcuterie wreath with a red velvet ribbon being placed on a festive Christmas table setting',
+    alt: 'Full-service MIASO catering: a styled event buffet with guests, a grazing display of fresh fruit, and a festive holiday table with a charcuterie wreath',
   },
 ]
 
