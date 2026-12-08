@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react'
 import './WhyMiaso.css'
 import photo0 from '../assets/photos/gallery/christmas-wreath-board.jpg'
-import photo1 from '../assets/photos/gallery/christmas-wreath-hands.jpg'
-import photo2 from '../assets/photos/gallery/christmas-table-candle.jpg'
-import photo3 from '../assets/photos/gallery/christmas-room-gift.jpg'
+import photo1 from '../assets/photos/gallery/christmas-table-nutcracker.jpg'
+import photo2 from '../assets/photos/gallery/christmas-gift-thankyou.jpg'
+import photo3 from '../assets/photos/gallery/christmas-tartlets.jpg'
+import photo4 from '../assets/photos/gallery/christmas-croissants.jpg'
 
 const CHECKLIST = [
   'Prepared by our own team in a licensed commercial kitchen',
@@ -17,9 +18,10 @@ const CHECKLIST = [
 
 const PHOTOS = [
   { src: photo0, alt: 'MIASO holiday charcuterie wreath with a red velvet ribbon, surrounded by Christmas decorations' },
-  { src: photo1, alt: 'A MIASO charcuterie wreath being placed on a festive Christmas table setting' },
-  { src: photo2, alt: 'A festive dining table set for a holiday event, with a MIASO charcuterie wreath, plates and a candle in warm afternoon light' },
-  { src: photo3, alt: 'A bright dining room with a table set for the holidays and a MIASO gift box with a thank-you card' },
+  { src: photo1, alt: 'A holiday place setting with a beaded nutcracker ornament on a festive tablecloth' },
+  { src: photo2, alt: 'A MIASO holiday gift box wrapped in cellophane with a red velvet ribbon and a thank-you card' },
+  { src: photo3, alt: 'Prosciutto and fig tartlets with cream cheese, prepared by MIASO' },
+  { src: photo4, alt: 'Smoked salmon and cucumber croissant bites, prepared by MIASO' },
 ]
 
 function prefersReducedMotion() {
