@@ -113,11 +113,11 @@
     padding: 40px 24px;
   }
   .xmas-band__gift img {
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 4 / 3; /* the whole source crop, no extra zoom */
   }
   .xmas-band__gift {
-    max-width: none;
-    justify-self: stretch;
+    max-width: 300px;
+    justify-self: start;
   }
 }
 
