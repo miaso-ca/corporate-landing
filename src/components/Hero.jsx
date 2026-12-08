@@ -61,11 +61,6 @@ export default function Hero({ onRequestQuote }) {
               Mobile Cart and full-service events, MIASO delivers fresh food, thoughtful
               presentation and seamless support across Toronto and the GTA.
             </p>
-            {isXmas && (
-              <p className="hero__offer">
-                Holiday offer: $55 per guest + macarons with your company logo as a&nbsp;gift.
-              </p>
-            )}
             <div className="hero__actions">
               <button className="btn" type="button" onClick={onRequestQuote}>
                 {isXmas ? 'Book your holiday\u00a0party' : 'Request a Corporate\u00a0Quote'}

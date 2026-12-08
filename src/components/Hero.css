@@ -40,15 +40,6 @@
   text-wrap: pretty;
 }
 
-.hero__offer {
-  margin: 14px 0 0;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.5;
-  color: var(--cta);
-  max-width: 480px;
-}
-
 .hero__actions {
   margin-top: 22px;
 }
