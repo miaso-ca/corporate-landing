@@ -3,6 +3,8 @@ import QuickCaptureForm from './QuickCaptureForm.jsx'
 import useReveal from '../hooks/useReveal.js'
 import { setPreselect } from '../lib/preselect.js'
 import { trackCardClick } from '../lib/analytics.js'
+import { isXmas } from '../lib/campaign.js'
+import xmasFullservicePhoto from '../assets/photos/xmas-fullservice-card.webp'
 import lunchesPhoto from '../assets/photos/catering-lunches-venue.jpg'
 import platterSpreadPhoto from '../assets/photos/catering-platter-tray.webp'
 import fullserviceTableWidePhoto from '../assets/photos/catering-fullservice-christmas.webp'
@@ -85,7 +87,8 @@ const OPTIONS = [
     // shows the full length of the table (more dish variety) alongside
     // her plating, a stronger "full-service" shot than the tighter crop
     // it replaces.
-    photo: fullserviceTableWidePhoto,
+    // Christmas variant: the hero already shows the candlelit table, so the card gets another angle.
+    photo: isXmas ? xmasFullservicePhoto : fullserviceTableWidePhoto,
     photoPosition: '50% 50%',
     alt: 'Full-service MIASO catering: a complete holiday buffet table with candles, greenery, red ribbons and a wide selection of canapés',
   },

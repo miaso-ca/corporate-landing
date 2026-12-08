@@ -1,5 +1,5 @@
 import { setPreselect } from '../lib/preselect.js'
-import macaronsPhoto from '../assets/photos/xmas-macarons.webp'
+import macaronsPhoto from '../assets/photos/xmas-macarons-band.webp'
 import './XmasBand.css'
 
 // Both pieces render only in the ?campaign=xmas variant (see App.jsx):
@@ -22,12 +22,19 @@ export default function XmasBand() {
       <section className="xmas-band" aria-label="Holiday Corporate Package">
         <div className="xmas-band__inner">
           <div className="xmas-band__package">
-            <h2 className="xmas-band__title">Holiday Corporate Package</h2>
+            <h2 className="xmas-band__title">Holiday Corporate&nbsp;Package</h2>
             <ul className="xmas-band__list">
               {POINTS.map((p) => (
                 <li key={p}>{p}</li>
               ))}
             </ul>
+            <a
+              className="xmas-band__cta"
+              href="#quote"
+              onClick={() => setPreselect({ eventType: 'Holiday Party' })}
+            >
+              Get the holiday offer
+            </a>
           </div>
           <div className="xmas-band__gift">
             <img src={macaronsPhoto} alt="Macarons printed with a company logo" loading="lazy" />
@@ -39,13 +46,6 @@ export default function XmasBand() {
               </p>
             </div>
           </div>
-          <a
-            className="xmas-band__cta"
-            href="#quote"
-            onClick={() => setPreselect({ eventType: 'Holiday Party' })}
-          >
-            Get the holiday offer
-          </a>
         </div>
       </section>
       <div className="xmas-bridge">

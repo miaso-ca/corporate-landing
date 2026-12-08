@@ -81,6 +81,7 @@
 .catering-card__title {
   font-size: 21px;
   margin: 22px 24px 0;
+  text-wrap: balance;
 }
 
 .catering-card__desc {
